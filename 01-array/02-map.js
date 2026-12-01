@@ -14,7 +14,11 @@ const electronics = [
   { name: "television", price: 60000 },
   { name: "tablet", price: 60000 }
 ];
+// original array is not changed
+console.log("electronics:", electronics);
 
+
+// 
 const names = electronics.map(e => e.name);
 console.log("electronics names:", names); // ["laptop", "mouse", "phone", "television", "tablet"]
 const withTax = electronics.map(e => (
@@ -24,3 +28,12 @@ const withTax = electronics.map(e => (
   }
 ));
 console.log("electronics with tax:", withTax);
+
+const copied = electronics.map(e => (
+  {
+    name: e.name.toUpperCase(),
+    price: e.price*0.01
+  }
+));
+
+console.log("copied electronics:", copied);
