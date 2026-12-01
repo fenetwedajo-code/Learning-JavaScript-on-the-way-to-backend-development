@@ -30,3 +30,15 @@ products.push("phone"); // add phone at the end
 products.pop(); // remove phone from the last
 console.log(product.slice(1, 3)); // prints element at the 1 and 2
 ```
+
+#### map
+
+\*\*map takes an array , applies every transformation to every item, and gives a new array with the result.
+
+```js
+const numbers = [1, 2, 3];
+const doubled = numbers.map((n) => n * 2);
+
+console.log(doubled); // [2, 4, 6]
+console.log(numbers); // [1, 2, 3]  (original untouched)
+```
