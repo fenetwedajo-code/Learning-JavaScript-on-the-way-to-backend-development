@@ -14,3 +14,5 @@ const filteredElectronics = electronics
   .map(e => e.name.toUpperCase());
 
 console.log("filtered electronics:", filteredElectronics); 
+
+console.log("original electronics:", electronics);
