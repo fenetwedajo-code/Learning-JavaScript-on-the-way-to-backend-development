@@ -16,3 +16,18 @@ const filteredElectronics = electronics
 console.log("filtered electronics:", filteredElectronics); 
 
 console.log("original electronics:", electronics);
+
+const num1 = [1, 2, 3, 4, 6,];
+const num2 = [5, 7];
+
+const combined = [...num1, ...num2];
+console.log("combined array:", combined);
+
+combined.sort((a, b) => (a - b));
+
+console.log("sorted:", combined);
+
+const filteredAndMapped = combined
+  .filter(num => num % 2 === 0)
+  .map(num => num * 2);
+console.log("filtered and mapped:", filteredAndMapped);
