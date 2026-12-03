@@ -42,3 +42,72 @@ const doubled = numbers.map((n) => n * 2);
 console.log(doubled); // [2, 4, 6]
 console.log(numbers); // [1, 2, 3]  (original untouched)
 ```
+
+## filter
+
+Returns a **new array** with only the items that pass a test. The original is not changed.
+
+```js
+const available = products.filter((p) => p.inStock);
+const cheapAndAvailable = products.filter((p) => p.price < 100 && p.inStock);
+```
+
+- The callback returns `true` (keep) or `false` (drop).
+- The result can be shorter or empty (`[]`), never longer.
+
+## find
+
+Returns the **first item** that passes a test, or `undefined` if nothing matches.
+
+```js
+const product = products.find((p) => p.id === 2);
+if (!product) console.log("Product not found");
+```
+
+- `filter` returns an array of all matches. `find` returns one item.
+- Always check for `undefined` before using the result.
+- `findIndex` returns the position (or `-1`).
+
+## some / every
+
+Both return `true` or `false`.
+
+```js
+products.some((p) => !p.inStock); // is at least one out of stock?
+products.every((p) => p.inStock); // are all in stock?
+```
+
+- `some` stops at the first `true`. `every` stops at the first `false`.
+- `[].every(...)` is `true` and `[].some(...)` is `false`.
+
+## reduce
+
+Combines all items into **one value** (a total, a count, or an object).
+
+```js
+const total = products.reduce((sum, p) => sum + p.price, 0);
+```
+
+- `accumulator` is the running result. The callback must **return** it every round.
+- Always give an initial value (the `0` at the end).
+- Use it for totals, counts, and grouping. Use `map` or `filter` when they are enough.
+
+## sort
+
+Puts items in order. It **changes the original array**.
+
+```js
+const byPrice = [...products].sort((a, b) => a.price - b.price); // low to high
+const byName = [...products].sort((a, b) => a.name.localeCompare(b.name));
+```
+
+- Default `sort()` sorts as text, so `[10, 9, 1]` becomes `[1, 10, 9]`.
+- Numbers: `a - b` is ascending, `b - a` is descending.
+- Strings: use `localeCompare`.
+- Copy with `[...array]` first to keep the original order.
+
+## Key Lessons
+
+- `map`, `filter`, `find`, `some`, `every`, and `reduce` do not change the original array.
+- `sort`, `push`, and `pop` do change it.
+- Callbacks with `{}` need an explicit `return`.
