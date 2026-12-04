@@ -8,4 +8,3 @@ const user = {
   skills: ["JS", "Node"],        // array
   address: { city: "Jimma" },    // another object
 };
-
