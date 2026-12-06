@@ -10,8 +10,18 @@ const name1 = user.name;
 const age1 = user.age;
 
 // With destructuring
-const { name, age } = user;
-console.log(name, age);   // "Abel" 22
+const { name: names, age: ages } = user;
+console.log( "the name:" , names,"And", "the age:" ,ages);   // "Abel" 22
 
-// 2. Spread: copying all properties of an object or all items of an array into a new object or array
+// 2. Spread: copying all properties of an object or all items of an array into a new object or array and spread is used for copying and updating without changing the original
+const fruits = ["apple", "banana"];
+const moreFruits = [...fruits, "orange"];
+// ["apple", "banana", "orange"]
+
+//const user = { name: "Abel", age: 22 };
+//const updated = { ...user, age: 23 };
+// { name: "Abel", age: 23 }
+
+const [first, ...others] = [1, 2, 3, 4, 5];
+console.log(first, others);
 
