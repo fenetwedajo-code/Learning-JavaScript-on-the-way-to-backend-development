@@ -16,8 +16,8 @@ Become a backend developer: build secure, well-structured APIs and work with dat
 | 1 | Objects, strings, Set/Map | ✅ |
 | 1 | Destructuring, spread & rest | ✅|
 | 2 | Closures, `this`, prototypes, classes | ✅ |
-| 2 | Async JS (Promises, async/await) | ⏳ |
-| 3 | Node.js basics (modules, fs, npm) | ⏳ |
+| 2 | Async JS (Promises, async/await) | 🔄 |
+| 3 | Node.js basics (modules, fs, npm) | 🔄 |
 | 4 | Express.js & REST APIs | ⏳ |
 | 5 | Databases (SQL / MongoDB) | ⏳ |
 | 6 | Authentication & security | ⏳ |
