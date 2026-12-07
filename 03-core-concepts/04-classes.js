@@ -20,3 +20,25 @@ abel.greet();   // Hi, I am Abel
 sara.greet();// Hi, I am Sara
 
 console.log(abel instanceof Person); // true
+
+class Account {
+  #balance = 0;              // private: only usable inside the class
+
+  constructor(owner) {
+    this.owner = owner;
+  }
+
+  deposit(amount) {
+    if (amount <= 0) throw new Error("Amount must be positive");
+    this.#balance += amount;
+  }
+
+  getBalance() {
+    return this.#balance;
+  }
+}
+
+const acc = new Account("Abel");
+acc.deposit(100);
+console.log(acc.getBalance());   // 100
+//console.log(acc.#balance);       // SyntaxError: can't access from outside
