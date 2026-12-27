@@ -1,6 +1,6 @@
 "use strict";
 
-const productService = require("../services/productService");
+const productService = require("../service/productservice");
 
 function getProducts(req, res) {
   res.json(productService.getAll());
