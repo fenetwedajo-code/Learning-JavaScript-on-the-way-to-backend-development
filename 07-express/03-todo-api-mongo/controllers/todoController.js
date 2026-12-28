@@ -11,7 +11,7 @@ async function getTodos(req, res) {
 }
 
 async function getTodo(req, res) {
-  const todo = await todoService.getById(Number(req.params.id));
+  const todo = await todoService.getById((req.params.id));
   if (!todo) return res.status(404).json({ error: "Todo not found" });
   res.json(todo);
 }
@@ -45,13 +45,13 @@ async function updateTodo(req, res) {
     changes.done = done;
   }
 
-  const todo = await todoService.update(Number(req.params.id), changes);
+  const todo = await todoService.update((req.params.id), changes);
   if (!todo) return res.status(404).json({ error: "Todo not found" });
   res.json(todo);
 }
 
 async function deleteTodo(req, res) {
-  const deleted = await todoService.remove(Number(req.params.id));
+  const deleted = await todoService.remove((req.params.id));
   if (!deleted) return res.status(404).json({ error: "Todo not found" });
   res.status(204).send();   // 204 = success, no content
 }

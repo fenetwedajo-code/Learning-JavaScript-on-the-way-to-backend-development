@@ -1,5 +1,5 @@
 {
-  "name": "02-todo-api",
+  "name": "03-todo-api-mongo",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
