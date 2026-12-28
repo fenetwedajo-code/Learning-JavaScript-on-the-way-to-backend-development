@@ -129,7 +129,7 @@ Because only the service touches the data, I can replace the JSON file with a da
 
 ## Next Steps
 
-- [ ] Replace the JSON file with MongoDB and Mongoose
+- [x] Replace the JSON file with MongoDB and Mongoose ([see 03-todo-api-mongo](../03-todo-api-mongo))
 - [ ] Add search (`?search=milk`)
 - [ ] Add user accounts and authentication (JWT)
 - [ ] Deploy the API
